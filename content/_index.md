@@ -4,7 +4,7 @@ title: "US ETF Portfolio Score"
 
 # US ETF Portfolios' Annual Score
 
-US ETFs를 이용한 21개의 자산배분 전략을 4개의 계량 평가 기준으로 종합 평가해 보는 대화형 순위 현황판.
+US ETFs를 이용한 21개 자산배분 전략을 4개 계량적 기준으로 종합 평가해 보는 대화형 순위 현황판.
 
 <video controls preload="metadata" playsinline poster="images/video-frame.jpg" style="width: 100%; max-width: 820px; border-radius: 8px; margin: 1rem 0; box-shadow: 0 4px 12px rgba(0,0,0,0.15); display: block;">
   <source src="video.mp4" type="video/mp4">

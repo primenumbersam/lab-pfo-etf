@@ -5,7 +5,7 @@ weight: 30
 
 # ETF Universe
 
-{{% details title="ETF 데이터 (data/etfs.json) 관리 파이프라인" open=false %}}
+{{% details title="ETF 데이터 (data/etfs.json) 관리" open=false %}}
 `data/etfs.json` 파일은 `tools/fetcher`를 통해 Yahoo Finance API에서 자동 추출한 37개 ETF의 최신 AUM, 수수료율, 상위 편입 종목(Top Holdings)을 정규화하여 관리한다.
 {{% /details %}}
 
