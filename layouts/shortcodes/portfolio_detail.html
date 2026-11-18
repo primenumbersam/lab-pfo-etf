@@ -171,8 +171,8 @@
         <span>+10% 이상</span>
       </div>
     </div>
-    <div style="overflow-x: auto; width: 100%; display: flex; justify-content: center; padding: 0.5rem 0;">
-      <div id="chart-heatmap-matrix" style="min-height: 650px;"></div>
+    <div style="overflow-x: auto; width: 100%; padding: 0.5rem 0;">
+      <div id="chart-heatmap-matrix" style="margin: 0 auto;"></div>
     </div>
   </div>
 
@@ -374,16 +374,17 @@
           }
         });
 
-        const leftPadding = 55;
-        const rightPadding = 25;
         const topPadding = 20;
         const bottomPadding = 45;
 
         function updateHeatmapDimensions() {
           const parentWidth = heatEl.parentElement ? heatEl.parentElement.clientWidth : 750;
+          const isNarrow = parentWidth < 500;
+          const leftPadding = isNarrow ? 44 : 55;
+          const rightPadding = isNarrow ? 10 : 25;
           const availableWidth = parentWidth - (leftPadding + rightPadding);
           let cellSize = Math.floor(availableWidth / (years.length || 31));
-          if (cellSize < 18) cellSize = 18;
+          if (cellSize < 8) cellSize = 8;
           if (cellSize > 24) cellSize = 24;
 
           const gridWidth = cellSize * years.length;
@@ -394,13 +395,14 @@
           heatEl.style.width = totalWidth + 'px';
           heatEl.style.height = totalHeight + 'px';
 
-          return { gridWidth, gridHeight };
+          return { gridWidth, gridHeight, leftPadding, isNarrow };
         }
 
         const dims = updateHeatmapDimensions();
         const heatChart = echarts.init(heatEl, isDark ? 'dark' : null);
 
         function getHeatmapOption(gridDims) {
+          const labelInterval = gridDims.isNarrow ? 5 : 2;
           return {
             backgroundColor: 'transparent',
             tooltip: {
@@ -417,7 +419,7 @@
             grid: {
               width: gridDims.gridWidth,
               height: gridDims.gridHeight,
-              left: leftPadding,
+              left: gridDims.leftPadding,
               top: topPadding
             },
             xAxis: {
@@ -425,11 +427,11 @@
               data: years,
               position: 'bottom',
               splitArea: { show: false },
-              axisLabel: { color: textColor, fontSize: 10, interval: 2 },
+              axisLabel: { color: textColor, fontSize: 10, interval: labelInterval },
               axisLine: { lineStyle: { color: textColor } },
               name: '종료 연도 (End Year)',
               nameLocation: 'middle',
-              nameGap: 28,
+              nameGap: gridDims.isNarrow ? 24 : 28,
               nameTextStyle: { color: textColor, fontSize: 11, fontWeight: 500 }
             },
             yAxis: {
@@ -437,11 +439,11 @@
               data: years,
               inverse: true,
               splitArea: { show: false },
-              axisLabel: { color: textColor, fontSize: 10, interval: 2 },
+              axisLabel: { color: textColor, fontSize: 10, interval: labelInterval },
               axisLine: { lineStyle: { color: textColor } },
               name: '시작 연도 (Start Year)',
               nameLocation: 'middle',
-              nameGap: 36,
+              nameGap: gridDims.isNarrow ? 30 : 36,
               nameTextStyle: { color: textColor, fontSize: 11, fontWeight: 500 }
             },
             visualMap: {
