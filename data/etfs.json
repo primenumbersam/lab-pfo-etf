@@ -7,16 +7,16 @@
     "currency": "USD",
     "inception_date": "2007-05-30",
     "expense_ratio": 0.0013519999,
-    "aum": 49792606208,
+    "aum": 48510820352,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Bills",
     "top_holdings": null,
     "returns": {
-      "1m": 0.35,
-      "3m": 0.92,
-      "real_3m": 0.32,
+      "1m": -0.02,
+      "3m": 0.62,
+      "real_3m": 0.02,
       "ytd": 3.02,
-      "1y": 3.69
+      "1y": 3.35
     }
   },
   "DIA": {
@@ -27,67 +27,67 @@
     "currency": "USD",
     "inception_date": "1998-01-20",
     "expense_ratio": 0.0016,
-    "aum": 43860340736,
+    "aum": 45135511552,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large",
     "top_holdings": [
       {
         "symbol": "GS",
         "name": "The Goldman Sachs Group Inc",
-        "weight": 0.1048086
+        "weight": 0.1026266
       },
       {
         "symbol": "CAT",
         "name": "Caterpillar Inc",
-        "weight": 0.094382
+        "weight": 0.071444504
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.0597054
+        "weight": 0.059875697
       },
       {
         "symbol": "AMGN",
         "name": "Amgen Inc",
-        "weight": 0.0490669
-      },
-      {
-        "symbol": "UNH",
-        "name": "UnitedHealth Group Inc",
-        "weight": 0.042730797
+        "weight": 0.053462602
       },
       {
         "symbol": "V",
         "name": "Visa Inc Class A",
-        "weight": 0.0418287
+        "weight": 0.047448803
+      },
+      {
+        "symbol": "UNH",
+        "name": "UnitedHealth Group Inc",
+        "weight": 0.0466893
       },
       {
         "symbol": "TRV",
         "name": "The Travelers Companies Inc",
-        "weight": 0.0415004
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc Class A",
-        "weight": 0.0400535
+        "weight": 0.045456
       },
       {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.038766
+        "weight": 0.0395374
       },
       {
         "symbol": "JPM",
         "name": "JPMorgan Chase \u0026 Co",
-        "weight": 0.0385111
+        "weight": 0.0386667
+      },
+      {
+        "symbol": "SHW",
+        "name": "Sherwin-Williams Co",
+        "weight": 0.0381584
       }
     ],
     "returns": {
-      "1m": 1.71,
-      "3m": -1.04,
-      "real_3m": -1.63,
-      "ytd": 8.81,
-      "1y": 10.46
+      "1m": -1.97,
+      "3m": -3.29,
+      "real_3m": -3.87,
+      "ytd": 7.12,
+      "1y": 8.99
     }
   },
   "EFV": {
@@ -98,67 +98,67 @@
     "currency": "USD",
     "inception_date": "2005-08-05",
     "expense_ratio": 0.0031,
-    "aum": 30765787136,
+    "aum": 30413168640,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Developed-Large-Value",
     "top_holdings": [
       {
-        "symbol": "HSBA.L",
-        "name": "HSBC Holdings PLC",
-        "weight": 0.0311617
-      },
-      {
         "symbol": "SHEL.L",
         "name": "Shell PLC",
-        "weight": 0.0250299
+        "weight": 0.028703598
       },
       {
-        "symbol": "8306.T",
-        "name": "Mitsubishi UFJ Financial Group Inc",
-        "weight": 0.022934401
+        "symbol": "HSBA.L",
+        "name": "HSBC Holdings PLC",
+        "weight": 0.026924
       },
       {
         "symbol": "NESN.SW",
         "name": "Nestle SA",
-        "weight": 0.0213829
+        "weight": 0.0243047
+      },
+      {
+        "symbol": "8306.T",
+        "name": "Mitsubishi UFJ Financial Group Inc",
+        "weight": 0.021406
       },
       {
         "symbol": "ROP.SW",
         "name": "Roche Holding AG Ordinary Shares new",
-        "weight": 0.0173455
-      },
-      {
-        "symbol": "ALV.DE",
-        "name": "Allianz SE",
-        "weight": 0.0163795
-      },
-      {
-        "symbol": "7203.T",
-        "name": "Toyota Motor Corp",
-        "weight": 0.0160692
+        "weight": 0.020499999
       },
       {
         "symbol": "NOVN.SW",
         "name": "Novartis AG Registered Shares",
-        "weight": 0.0155621
+        "weight": 0.0177356
+      },
+      {
+        "symbol": "ALV.DE",
+        "name": "Allianz SE",
+        "weight": 0.0170769
       },
       {
         "symbol": "TTE.PA",
         "name": "TotalEnergies SE",
-        "weight": 0.0152712
+        "weight": 0.017006101
       },
       {
-        "symbol": "8316.T",
-        "name": "Sumitomo Mitsui Financial Group Inc",
-        "weight": 0.0146379005
+        "symbol": "7203.T",
+        "name": "Toyota Motor Corp",
+        "weight": 0.016951801
+      },
+      {
+        "symbol": "IBE.MC",
+        "name": "Iberdrola SA",
+        "weight": 0.0141091
       }
     ],
     "returns": {
-      "1m": 0.15,
-      "3m": -2,
-      "real_3m": -2.58,
-      "ytd": 13.94,
-      "1y": 21.22
+      "1m": -1.61,
+      "3m": -4.15,
+      "real_3m": -4.72,
+      "ytd": 12.43,
+      "1y": 17.04
     }
   },
   "GLD": {
@@ -169,16 +169,16 @@
     "currency": "USD",
     "inception_date": "2004-11-18",
     "expense_ratio": 0.004,
-    "aum": 141702414336,
+    "aum": 131009642496,
     "asset_class": "Commodities \u0026 Real Estate",
     "asset_type": "Gold-Global",
     "top_holdings": null,
     "returns": {
-      "1m": -6.58,
-      "3m": -4.24,
-      "real_3m": -4.81,
-      "ytd": -10.23,
-      "1y": -3.88
+      "1m": -8.49,
+      "3m": -16.58,
+      "real_3m": -17.08,
+      "ytd": -16.49,
+      "1y": -15.08
     }
   },
   "GOVT": {
@@ -189,16 +189,16 @@
     "currency": "USD",
     "inception_date": "2012-02-24",
     "expense_ratio": 0.0005,
-    "aum": 41371131904,
+    "aum": 43158413312,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Intermediate",
     "top_holdings": null,
     "returns": {
-      "1m": 2.34,
-      "3m": 0.37,
-      "real_3m": -0.23,
-      "ytd": -0.4,
-      "1y": -0.26
+      "1m": -0.87,
+      "3m": -0.49,
+      "real_3m": -1.08,
+      "ytd": -1.16,
+      "1y": -1.2
     }
   },
   "GSG": {
@@ -209,16 +209,16 @@
     "currency": "USD",
     "inception_date": "2006-07-21",
     "expense_ratio": 0.0075,
-    "aum": 1027415552,
+    "aum": 1061296640,
     "asset_class": "Commodities \u0026 Real Estate",
     "asset_type": "Commodities-Global",
     "top_holdings": null,
     "returns": {
-      "1m": 4.08,
-      "3m": 15.54,
-      "real_3m": 14.85,
-      "ytd": 60.54,
-      "1y": 60.61
+      "1m": -6.52,
+      "3m": -4.62,
+      "real_3m": -5.19,
+      "ytd": 44.15,
+      "1y": 42.72
     }
   },
   "IAU": {
@@ -229,16 +229,16 @@
     "currency": "USD",
     "inception_date": "2005-01-28",
     "expense_ratio": 0.0025,
-    "aum": 62220972032,
+    "aum": 58116382720,
     "asset_class": "Commodities \u0026 Real Estate",
     "asset_type": "Gold-Global",
     "top_holdings": null,
     "returns": {
-      "1m": -6.63,
-      "3m": -4.27,
-      "real_3m": -4.84,
-      "ytd": -10.16,
-      "1y": -3.79
+      "1m": -8.42,
+      "3m": -16.52,
+      "real_3m": -17.02,
+      "ytd": -16.34,
+      "1y": -14.91
     }
   },
   "IEMG": {
@@ -249,67 +249,67 @@
     "currency": "USD",
     "inception_date": "2012-10-24",
     "expense_ratio": 0.00090000004,
-    "aum": 160075055104,
+    "aum": 145913298944,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Emerging-Large",
     "top_holdings": [
       {
         "symbol": "2330.TW",
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 0.1370609
+        "weight": 0.1393971
       },
       {
         "symbol": "005930.KQ",
         "name": "Samsung Electronics Co Ltd",
-        "weight": 0.066248
+        "weight": 0.0613859
       },
       {
         "symbol": "000660.KQ",
         "name": "SK hynix Inc",
-        "weight": 0.0517509
+        "weight": 0.0456854
       },
       {
         "symbol": "0700.HK",
         "name": "Tencent Holdings Ltd",
-        "weight": 0.0240606
+        "weight": 0.0233586
       },
       {
         "symbol": "9988.HK",
         "name": "Alibaba Group Holding Ltd Ordinary Shares",
-        "weight": 0.016271401
+        "weight": 0.016122399
       },
       {
         "symbol": "2454.TW",
         "name": "MediaTek Inc",
-        "weight": 0.0159361
-      },
-      {
-        "symbol": "2308.TW",
-        "name": "Delta Electronics Inc",
-        "weight": 0.0082578
-      },
-      {
-        "symbol": "005935",
-        "name": "Samsung Electronics Co Ltd Participating Preferred",
-        "weight": 0.0082577
+        "weight": 0.0134924995
       },
       {
         "symbol": "00939",
         "name": "China Construction Bank Corp Class H",
-        "weight": 0.0075314
+        "weight": 0.008564101
+      },
+      {
+        "symbol": "005935",
+        "name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+        "weight": 0.0081409
       },
       {
         "symbol": "2317.TW",
         "name": "Hon Hai Precision Industry Co Ltd",
-        "weight": 0.006917
+        "weight": 0.0071821
+      },
+      {
+        "symbol": "HDFCBANK.NS",
+        "name": "HDFC Bank Ltd",
+        "weight": 0.0064973
       }
     ],
     "returns": {
-      "1m": -8.51,
-      "3m": -4.33,
-      "real_3m": -4.9,
-      "ytd": 11.35,
-      "1y": 11.34
+      "1m": -1.53,
+      "3m": -10.05,
+      "real_3m": -10.59,
+      "ytd": 9.84,
+      "1y": 12.05
     }
   },
   "IGOV": {
@@ -320,16 +320,16 @@
     "currency": "USD",
     "inception_date": "2009-01-30",
     "expense_ratio": 0.0034999999,
-    "aum": 1302904576,
+    "aum": 1030125056,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-Developed-Intermediate",
     "top_holdings": null,
     "returns": {
-      "1m": 1.13,
-      "3m": -1.93,
-      "real_3m": -2.51,
-      "ytd": -3.46,
-      "1y": -3.62
+      "1m": -2.35,
+      "3m": -3.62,
+      "real_3m": -4.19,
+      "ytd": -5.33,
+      "1y": -4.68
     }
   },
   "IJR": {
@@ -340,67 +340,67 @@
     "currency": "USD",
     "inception_date": "2000-05-26",
     "expense_ratio": 0.00059999997,
-    "aum": 102559449088,
+    "aum": 105578758144,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Small",
     "top_holdings": [
       {
         "symbol": "XTSLA",
         "name": "BlackRock Cash Funds Treasury SL Agency",
-        "weight": 0.0170977
-      },
-      {
-        "symbol": "FORM",
-        "name": "FormFactor Inc",
-        "weight": 0.0067757
-      },
-      {
-        "symbol": "VSAT",
-        "name": "Viasat Inc",
-        "weight": 0.005632
+        "weight": 0.0118606
       },
       {
         "symbol": "GKOS",
         "name": "Glaukos Corp",
-        "weight": 0.0056256996
+        "weight": 0.0079789
       },
       {
-        "symbol": "QRVO",
-        "name": "Qorvo Inc",
-        "weight": 0.0054562003
-      },
-      {
-        "symbol": "MTCH",
-        "name": "Match Group Inc Ordinary Shares - New",
-        "weight": 0.0053538
-      },
-      {
-        "symbol": "PTGX",
-        "name": "Protagonist Therapeutics Inc",
-        "weight": 0.0052958
+        "symbol": "VSAT",
+        "name": "Viasat Inc",
+        "weight": 0.0060406
       },
       {
         "symbol": "PAYC",
         "name": "Paycom Software Inc",
-        "weight": 0.0048710997
+        "weight": 0.0057953
       },
       {
-        "symbol": "ESI",
-        "name": "Element Solutions Inc",
-        "weight": 0.0048273
+        "symbol": "SM",
+        "name": "SM Energy Co",
+        "weight": 0.0054682
+      },
+      {
+        "symbol": "MTCH",
+        "name": "Match Group Inc Ordinary Shares - New",
+        "weight": 0.0054119
+      },
+      {
+        "symbol": "PTGX",
+        "name": "Protagonist Therapeutics Inc",
+        "weight": 0.0053363
       },
       {
         "symbol": "RHP",
         "name": "Ryman Hospitality Properties Inc",
-        "weight": 0.0047383998
+        "weight": 0.0051747
+      },
+      {
+        "symbol": "TGTX",
+        "name": "TG Therapeutics Inc",
+        "weight": 0.0049408
+      },
+      {
+        "symbol": "LTH",
+        "name": "Life Time Group Holdings Inc",
+        "weight": 0.0048771
       }
     ],
     "returns": {
-      "1m": 3.12,
-      "3m": -3.21,
-      "real_3m": -3.79,
-      "ytd": 17.7,
-      "1y": 20.84
+      "1m": -2.39,
+      "3m": -3.02,
+      "real_3m": -3.6,
+      "ytd": 15.86,
+      "1y": 16.36
     }
   },
   "IWF": {
@@ -411,67 +411,67 @@
     "currency": "USD",
     "inception_date": "2000-05-26",
     "expense_ratio": 0.0018000001,
-    "aum": 127738003456,
+    "aum": 120289034240,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large-Growth",
     "top_holdings": [
       {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
-        "weight": 0.1565809
+        "weight": 0.1494285
       },
       {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.0766651
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc Class A",
-        "weight": 0.058916897
+        "weight": 0.084497206
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.0559893
+        "weight": 0.060678102
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc Class A",
+        "weight": 0.051033102
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom Inc",
-        "weight": 0.0480132
+        "weight": 0.047479402
       },
       {
         "symbol": "GOOG",
         "name": "Alphabet Inc Class C",
-        "weight": 0.0476167
-      },
-      {
-        "symbol": "META",
-        "name": "Meta Platforms Inc Class A",
-        "weight": 0.0383247
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 0.035292998
+        "weight": 0.0414082
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.0304699
+        "weight": 0.0365672
       },
       {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices Inc",
-        "weight": 0.0292536
+        "symbol": "LLY",
+        "name": "Eli Lilly and Co",
+        "weight": 0.03542
+      },
+      {
+        "symbol": "META",
+        "name": "Meta Platforms Inc Class A",
+        "weight": 0.0346149
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron Technology Inc",
+        "weight": 0.0312225
       }
     ],
     "returns": {
-      "1m": -6.11,
-      "3m": -0.51,
-      "real_3m": -1.1,
-      "ytd": -0.34,
-      "1y": -2.48
+      "1m": -3.11,
+      "3m": -7.01,
+      "real_3m": -7.56,
+      "ytd": -4.58,
+      "1y": -4.79
     }
   },
   "QQQ": {
@@ -482,67 +482,67 @@
     "currency": "USD",
     "inception_date": "1999-03-10",
     "expense_ratio": 0.0018000001,
-    "aum": 498945982464,
+    "aum": 463833595904,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large",
     "top_holdings": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 0.0832742
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.073533505
+        "weight": 0.0815917
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 0.080005705
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.057623
+        "weight": 0.062867396
       },
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
-        "weight": 0.050244797
-      },
-      {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices Inc",
-        "weight": 0.0417138
+        "weight": 0.0447466
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.0406602
+        "weight": 0.0420532
       },
       {
-        "symbol": "META",
-        "name": "Meta Platforms Inc Class A",
-        "weight": 0.032625798
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc Class A",
-        "weight": 0.0305482
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc Class C",
-        "weight": 0.0284936
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices Inc",
+        "weight": 0.0369033
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.0282008
+        "weight": 0.0340695
+      },
+      {
+        "symbol": "META",
+        "name": "Meta Platforms Inc Class A",
+        "weight": 0.029663898
+      },
+      {
+        "symbol": "WMT",
+        "name": "Walmart Inc",
+        "weight": 0.026898898
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc Class A",
+        "weight": 0.026636802
       }
     ],
     "returns": {
-      "1m": -6.66,
-      "3m": 0.47,
-      "real_3m": -0.13,
-      "ytd": 12.78,
-      "1y": 10.81
+      "1m": -2.57,
+      "3m": -6.13,
+      "real_3m": -6.69,
+      "ytd": 8.39,
+      "1y": 8.02
     }
   },
   "SCHD": {
@@ -553,67 +553,67 @@
     "currency": "USD",
     "inception_date": "2011-10-20",
     "expense_ratio": 0.00059999997,
-    "aum": 107887099904,
+    "aum": 121091694592,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large-Value",
     "top_holdings": [
       {
         "symbol": "TXN",
         "name": "Texas Instruments Inc",
-        "weight": 0.046566702
+        "weight": 0.0457825
       },
       {
-        "symbol": "QCOM",
-        "name": "Qualcomm Inc",
-        "weight": 0.0456261
-      },
-      {
-        "symbol": "PG",
-        "name": "Procter \u0026 Gamble Co",
-        "weight": 0.0423155
-      },
-      {
-        "symbol": "MRK",
-        "name": "Merck \u0026 Co Inc",
-        "weight": 0.0414663
-      },
-      {
-        "symbol": "KO",
-        "name": "Coca-Cola Co",
-        "weight": 0.0414537
+        "symbol": "COP",
+        "name": "ConocoPhillips",
+        "weight": 0.0434774
       },
       {
         "symbol": "CVX",
         "name": "Chevron Corp",
-        "weight": 0.0406494
+        "weight": 0.043122303
+      },
+      {
+        "symbol": "PG",
+        "name": "Procter \u0026 Gamble Co",
+        "weight": 0.0424353
+      },
+      {
+        "symbol": "KO",
+        "name": "Coca-Cola Co",
+        "weight": 0.041342802
       },
       {
         "symbol": "AMGN",
         "name": "Amgen Inc",
-        "weight": 0.0402952
+        "weight": 0.040803
+      },
+      {
+        "symbol": "HD",
+        "name": "The Home Depot Inc",
+        "weight": 0.0400759
       },
       {
         "symbol": "UNH",
         "name": "UnitedHealth Group Inc",
-        "weight": 0.0395164
+        "weight": 0.039484
+      },
+      {
+        "symbol": "MRK",
+        "name": "Merck \u0026 Co Inc",
+        "weight": 0.0382339
       },
       {
         "symbol": "PEP",
         "name": "PepsiCo Inc",
-        "weight": 0.0385756
-      },
-      {
-        "symbol": "VZ",
-        "name": "Verizon Communications Inc",
-        "weight": 0.0385659
+        "weight": 0.0378983
       }
     ],
     "returns": {
-      "1m": 9.99,
-      "3m": 7.75,
-      "real_3m": 7.11,
-      "ytd": 33.65,
-      "1y": 38.81
+      "1m": -1.27,
+      "3m": 2.64,
+      "real_3m": 2.03,
+      "ytd": 32.4,
+      "1y": 33.27
     }
   },
   "SCHF": {
@@ -624,62 +624,62 @@
     "currency": "USD",
     "inception_date": "2009-11-03",
     "expense_ratio": 0.00029999999,
-    "aum": 67947536384,
+    "aum": 67702251520,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Developed-Large",
     "top_holdings": [
       {
         "symbol": "005930.KQ",
         "name": "Samsung Electronics Co Ltd",
-        "weight": 0.0314294
+        "weight": 0.0268397
       },
       {
         "symbol": "000660.KQ",
         "name": "SK hynix Inc",
-        "weight": 0.0252813
+        "weight": 0.0210206
       },
       {
         "symbol": "ASML.AS",
         "name": "ASML Holding NV",
-        "weight": 0.0237472
-      },
-      {
-        "symbol": "HSBA.L",
-        "name": "HSBC Holdings PLC",
-        "weight": 0.0116002
-      },
-      {
-        "symbol": "RY",
-        "name": "Royal Bank of Canada",
-        "weight": 0.0094526
+        "weight": 0.0209674
       },
       {
         "symbol": "SHEL.L",
         "name": "Shell PLC",
-        "weight": 0.0093763
+        "weight": 0.0109084
       },
       {
         "symbol": "NOVN.SW",
         "name": "Novartis AG Registered Shares",
-        "weight": 0.0091507
+        "weight": 0.0104739
       },
       {
-        "symbol": "8306.T",
-        "name": "Mitsubishi UFJ Financial Group Inc",
-        "weight": 0.0083845
+        "symbol": "HSBA.L",
+        "name": "HSBC Holdings PLC",
+        "weight": 0.0101385
+      },
+      {
+        "symbol": "RY",
+        "name": "Royal Bank of Canada",
+        "weight": 0.0098314
       },
       {
         "symbol": "AZN.L",
         "name": "AstraZeneca PLC",
-        "weight": 0.008332
+        "weight": 0.0096589
+      },
+      {
+        "symbol": "NESN.SW",
+        "name": "Nestle SA",
+        "weight": 0.0091505
       }
     ],
     "returns": {
-      "1m": -1.78,
-      "3m": -1.64,
-      "real_3m": -2.23,
-      "ytd": 12.91,
-      "1y": 17.31
+      "1m": -2.98,
+      "3m": -6.17,
+      "real_3m": -6.73,
+      "ytd": 9.71,
+      "1y": 13.7
     }
   },
   "SCHH": {
@@ -690,67 +690,67 @@
     "currency": "USD",
     "inception_date": "2011-01-13",
     "expense_ratio": 0.0007,
-    "aum": 10558759936,
+    "aum": 11037447168,
     "asset_class": "Commodities \u0026 Real Estate",
     "asset_type": "REITs-US",
     "top_holdings": [
       {
         "symbol": "WELL",
         "name": "Welltower Inc",
-        "weight": 0.10200539
+        "weight": 0.099942796
       },
       {
         "symbol": "PLD",
         "name": "Prologis Inc",
-        "weight": 0.08844671
-      },
-      {
-        "symbol": "EQIX",
-        "name": "Equinix Inc",
-        "weight": 0.046838798
-      },
-      {
-        "symbol": "SPG",
-        "name": "Simon Property Group Inc",
-        "weight": 0.045699
+        "weight": 0.083026305
       },
       {
         "symbol": "AMT",
         "name": "American Tower Corp",
-        "weight": 0.0455089
+        "weight": 0.0496698
+      },
+      {
+        "symbol": "SPG",
+        "name": "Simon Property Group Inc",
+        "weight": 0.047382
+      },
+      {
+        "symbol": "EQIX",
+        "name": "Equinix Inc",
+        "weight": 0.0454906
       },
       {
         "symbol": "DLR",
         "name": "Digital Realty Trust Inc",
-        "weight": 0.0451811
-      },
-      {
-        "symbol": "O",
-        "name": "Realty Income Corp",
-        "weight": 0.0384858
+        "weight": 0.044977497
       },
       {
         "symbol": "PSA",
         "name": "Public Storage",
-        "weight": 0.0354193
+        "weight": 0.039179202
       },
       {
-        "symbol": "VTR",
-        "name": "Ventas Inc",
-        "weight": 0.0328841
+        "symbol": "O",
+        "name": "Realty Income Corp",
+        "weight": 0.0386495
       },
       {
         "symbol": "VMRK",
         "name": "Vivmark Residential",
-        "weight": 0.0325654
+        "weight": 0.0319597
+      },
+      {
+        "symbol": "VTR",
+        "name": "Ventas Inc",
+        "weight": 0.031209
       }
     ],
     "returns": {
-      "1m": 4.58,
-      "3m": -4.34,
-      "real_3m": -4.91,
-      "ytd": 12.57,
-      "1y": 13.07
+      "1m": -0.09,
+      "3m": -0.52,
+      "real_3m": -1.11,
+      "ytd": 13.69,
+      "1y": 12.49
     }
   },
   "SGOV": {
@@ -761,16 +761,16 @@
     "currency": "USD",
     "inception_date": "2020-06-01",
     "expense_ratio": 0.00090000004,
-    "aum": 112259588096,
+    "aum": 116836941824,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Bills",
     "top_holdings": null,
     "returns": {
-      "1m": 0.35,
-      "3m": 0.93,
-      "real_3m": 0.33,
-      "ytd": 3.06,
-      "1y": 3.76
+      "1m": -0.01,
+      "3m": 0.63,
+      "real_3m": 0.03,
+      "ytd": 3.08,
+      "1y": 3.41
     }
   },
   "SHY": {
@@ -781,22 +781,16 @@
     "currency": "USD",
     "inception_date": "2002-07-30",
     "expense_ratio": 0.0015,
-    "aum": 26281537536,
+    "aum": 27439355904,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Short",
-    "top_holdings": [
-      {
-        "symbol": "XTSLA",
-        "name": "BlackRock Cash Funds Treasury SL Agency",
-        "weight": 0.0140122
-      }
-    ],
+    "top_holdings": null,
     "returns": {
-      "1m": 0.92,
-      "3m": 0.54,
-      "real_3m": -0.06,
-      "ytd": 1.3,
-      "1y": 2.08
+      "1m": -0.37,
+      "3m": 0.07,
+      "real_3m": -0.53,
+      "ytd": 0.94,
+      "1y": 1.32
     }
   },
   "SPY": {
@@ -807,67 +801,67 @@
     "currency": "USD",
     "inception_date": "1993-01-29",
     "expense_ratio": 0.000945,
-    "aum": 809216114688,
+    "aum": 796865200128,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large",
     "top_holdings": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 0.0836162
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.0735303
+        "weight": 0.0770069
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 0.0758232
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.0576201
+        "weight": 0.0593322
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.0370001
+        "weight": 0.0361188
       },
       {
         "symbol": "GOOGL",
         "name": "Alphabet Inc Class A",
-        "weight": 0.030545799
+        "weight": 0.0251408
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom Inc",
-        "weight": 0.0252788
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc Class C",
-        "weight": 0.024504
+        "weight": 0.0237518
       },
       {
         "symbol": "META",
         "name": "Meta Platforms Inc Class A",
-        "weight": 0.0241938
+        "weight": 0.020762898
       },
       {
-        "symbol": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 0.0182
+        "symbol": "GOOG",
+        "name": "Alphabet Inc Class C",
+        "weight": 0.020247199
+      },
+      {
+        "symbol": "LLY",
+        "name": "Eli Lilly and Co",
+        "weight": 0.0173671
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.0151269
+        "weight": 0.017252099
       }
     ],
     "returns": {
-      "1m": -0.91,
-      "3m": 1.41,
-      "real_3m": 0.81,
-      "ytd": 11.69,
-      "1y": 12.36
+      "1m": -2.06,
+      "3m": -3.07,
+      "real_3m": -3.65,
+      "ytd": 8.86,
+      "1y": 9.45
     }
   },
   "SPYG": {
@@ -878,67 +872,67 @@
     "currency": "USD",
     "inception_date": "2000-10-02",
     "expense_ratio": 0.0004,
-    "aum": 56551608320,
+    "aum": 54032003072,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large-Growth",
     "top_holdings": [
       {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
-        "weight": 0.1499728
+        "weight": 0.1420722
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.1033474
+        "weight": 0.1111802
       },
       {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.0659419
+        "weight": 0.0721448
       },
       {
         "symbol": "GOOGL",
         "name": "Alphabet Inc Class A",
-        "weight": 0.0547886
+        "weight": 0.047108997
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom Inc",
-        "weight": 0.045338403
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc Class C",
-        "weight": 0.043940302
+        "weight": 0.044505302
       },
       {
         "symbol": "META",
         "name": "Meta Platforms Inc Class A",
-        "weight": 0.043393698
+        "weight": 0.0389049
+      },
+      {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc Class C",
+        "weight": 0.0379386
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.035171498
+        "weight": 0.0358707
       },
       {
-        "symbol": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 0.0326428
+        "symbol": "LLY",
+        "name": "Eli Lilly and Co",
+        "weight": 0.0325403
       },
       {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices Inc",
-        "weight": 0.027100101
+        "symbol": "BRK-B",
+        "name": "Berkshire Hathaway Inc Class B",
+        "weight": 0.028984899
       }
     ],
     "returns": {
-      "1m": -5.41,
-      "3m": -0.49,
-      "real_3m": -1.08,
-      "ytd": 9.52,
-      "1y": 8.67
+      "1m": -3.3,
+      "3m": -6.8,
+      "real_3m": -7.36,
+      "ytd": 4.81,
+      "1y": 5.15
     }
   },
   "SPYV": {
@@ -949,67 +943,67 @@
     "currency": "USD",
     "inception_date": "2000-10-02",
     "expense_ratio": 0.0004,
-    "aum": 35618357248,
+    "aum": 38891433984,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large-Value",
     "top_holdings": [
       {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.0833895
+        "weight": 0.0826011
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.039442502
+        "weight": 0.0364203
       },
       {
         "symbol": "XOM",
         "name": "ExxonMobil Holdings Corp",
-        "weight": 0.0229644
-      },
-      {
-        "symbol": "INTC",
-        "name": "Intel Corp",
-        "weight": 0.0205006
+        "weight": 0.0252905
       },
       {
         "symbol": "WMT",
         "name": "Walmart Inc",
-        "weight": 0.015892299
-      },
-      {
-        "symbol": "COST",
-        "name": "Costco Wholesale Corp",
-        "weight": 0.013854001
+        "weight": 0.0180799
       },
       {
         "symbol": "CVX",
         "name": "Chevron Corp",
-        "weight": 0.0138454
+        "weight": 0.015284999
+      },
+      {
+        "symbol": "COST",
+        "name": "Costco Wholesale Corp",
+        "weight": 0.0147472
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.013039201
+        "weight": 0.0140648
+      },
+      {
+        "symbol": "PG",
+        "name": "Procter \u0026 Gamble Co",
+        "weight": 0.0123365
       },
       {
         "symbol": "MRK",
         "name": "Merck \u0026 Co Inc",
-        "weight": 0.0123023
+        "weight": 0.0121175
       },
       {
-        "symbol": "BAC",
-        "name": "Bank of America Corp",
-        "weight": 0.0121468
+        "symbol": "UNH",
+        "name": "UnitedHealth Group Inc",
+        "weight": 0.0119999
       }
     ],
     "returns": {
-      "1m": 4.91,
-      "3m": 3.78,
-      "real_3m": 3.16,
-      "ytd": 14.3,
-      "1y": 16.95
+      "1m": -0.61,
+      "3m": 1.55,
+      "real_3m": 0.94,
+      "ytd": 13.76,
+      "1y": 14.76
     }
   },
   "TLT": {
@@ -1020,16 +1014,16 @@
     "currency": "USD",
     "inception_date": "2002-07-30",
     "expense_ratio": 0.0015,
-    "aum": 46233321472,
+    "aum": 47518568448,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Long",
     "top_holdings": null,
     "returns": {
-      "1m": 5.64,
-      "3m": 0.69,
-      "real_3m": 0.09,
-      "ytd": -2.83,
-      "1y": -5.44
+      "1m": -2.09,
+      "3m": -1.45,
+      "real_3m": -2.04,
+      "ytd": -4.58,
+      "1y": -5.95
     }
   },
   "URTH": {
@@ -1040,67 +1034,67 @@
     "currency": "USD",
     "inception_date": "2012-01-12",
     "expense_ratio": 0.0023999999,
-    "aum": 8177471488,
+    "aum": 9019294720,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Developed-Large",
     "top_holdings": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 0.057855602
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.0538968
+        "weight": 0.0563011
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 0.052333202
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.0398843
+        "weight": 0.0409607
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.0265345
+        "weight": 0.0258656
       },
       {
         "symbol": "GOOGL",
         "name": "Alphabet Inc Class A",
-        "weight": 0.022246499
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc Class C",
-        "weight": 0.017552
-      },
-      {
-        "symbol": "META",
-        "name": "Meta Platforms Inc Class A",
-        "weight": 0.017523201
+        "weight": 0.0182845
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom Inc",
-        "weight": 0.0174905
+        "weight": 0.016395
       },
       {
-        "symbol": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 0.0132169
+        "symbol": "META",
+        "name": "Meta Platforms Inc Class A",
+        "weight": 0.0150203
+      },
+      {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc Class C",
+        "weight": 0.0144456
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.0111855995
+        "weight": 0.0127196
+      },
+      {
+        "symbol": "LLY",
+        "name": "Eli Lilly and Co",
+        "weight": 0.0126225
       }
     ],
     "returns": {
-      "1m": -0.77,
-      "3m": 0.62,
-      "real_3m": 0.02,
-      "ytd": 10.89,
-      "1y": 12.47
+      "1m": -2.34,
+      "3m": -3.7,
+      "real_3m": -4.27,
+      "ytd": 8.04,
+      "1y": 9.46
     }
   },
   "VB": {
@@ -1111,67 +1105,67 @@
     "currency": "USD",
     "inception_date": "2004-01-30",
     "expense_ratio": 0.00029999999,
-    "aum": 175772319744,
+    "aum": 178192007168,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Small",
     "top_holdings": [
       {
         "symbol": "NTRA",
         "name": "Natera Inc",
-        "weight": 0.0071605
-      },
-      {
-        "symbol": "TWLO",
-        "name": "Twilio Inc Class A",
-        "weight": 0.0056823
-      },
-      {
-        "symbol": "RVMD",
-        "name": "Revolution Medicines Inc Ordinary Shares",
-        "weight": 0.005288
-      },
-      {
-        "symbol": "ILMN",
-        "name": "Illumina Inc",
-        "weight": 0.0052279
+        "weight": 0.0070318
       },
       {
         "symbol": "P",
         "name": "Everpure Inc Class A",
-        "weight": 0.0052247
-      },
-      {
-        "symbol": "OKTA",
-        "name": "Okta Inc Class A",
-        "weight": 0.0044216
+        "weight": 0.0049699
       },
       {
         "symbol": "MRNA",
         "name": "Moderna Inc",
-        "weight": 0.004377
+        "weight": 0.0049371
+      },
+      {
+        "symbol": "RVMD",
+        "name": "Revolution Medicines Inc Ordinary Shares",
+        "weight": 0.0048282
+      },
+      {
+        "symbol": "ILMN",
+        "name": "Illumina Inc",
+        "weight": 0.0044167
+      },
+      {
+        "symbol": "OKTA",
+        "name": "Okta Inc Class A",
+        "weight": 0.0043138997
+      },
+      {
+        "symbol": "TWLO",
+        "name": "Twilio Inc Class A",
+        "weight": 0.0039027
       },
       {
         "symbol": "EME",
         "name": "EMCOR Group Inc",
-        "weight": 0.0042105
+        "weight": 0.0037151
       },
       {
-        "symbol": "CRDO",
-        "name": "Credo Technology Group Holding Ltd",
-        "weight": 0.0041682
+        "symbol": "WSM",
+        "name": "Williams-Sonoma Inc",
+        "weight": 0.0036892
       },
       {
-        "symbol": "JBL",
-        "name": "Jabil Inc",
-        "weight": 0.0038021998
+        "symbol": "ATO",
+        "name": "Atmos Energy Corp",
+        "weight": 0.0036111998
       }
     ],
     "returns": {
-      "1m": 1.95,
-      "3m": -1.44,
-      "real_3m": -2.03,
-      "ytd": 13.54,
-      "1y": 16.1
+      "1m": -1.24,
+      "3m": -2.32,
+      "real_3m": -2.9,
+      "ytd": 12.81,
+      "1y": 13.68
     }
   },
   "VBIL": {
@@ -1182,16 +1176,16 @@
     "currency": "USD",
     "inception_date": "2025-02-12",
     "expense_ratio": 0.00059999997,
-    "aum": 12726850560,
+    "aum": 14292123648,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Bills",
     "top_holdings": null,
     "returns": {
-      "1m": 0.35,
-      "3m": 0.94,
-      "real_3m": 0.34,
+      "1m": -0.01,
+      "3m": 0.65,
+      "real_3m": 0.05,
       "ytd": 3.08,
-      "1y": 3.77
+      "1y": 3.43
     }
   },
   "VBK": {
@@ -1202,67 +1196,67 @@
     "currency": "USD",
     "inception_date": "2004-01-30",
     "expense_ratio": 0.0005,
-    "aum": 42941300736,
+    "aum": 42054135808,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Small-Growth",
     "top_holdings": [
       {
         "symbol": "NTRA",
         "name": "Natera Inc",
-        "weight": 0.0161421
-      },
-      {
-        "symbol": "TWLO",
-        "name": "Twilio Inc Class A",
-        "weight": 0.0128092
-      },
-      {
-        "symbol": "RVMD",
-        "name": "Revolution Medicines Inc Ordinary Shares",
-        "weight": 0.0119186
-      },
-      {
-        "symbol": "ILMN",
-        "name": "Illumina Inc",
-        "weight": 0.0117877
+        "weight": 0.0165538
       },
       {
         "symbol": "P",
         "name": "Everpure Inc Class A",
-        "weight": 0.0117775
+        "weight": 0.0116994
+      },
+      {
+        "symbol": "RVMD",
+        "name": "Revolution Medicines Inc Ordinary Shares",
+        "weight": 0.0113663
+      },
+      {
+        "symbol": "ILMN",
+        "name": "Illumina Inc",
+        "weight": 0.0103984
       },
       {
         "symbol": "OKTA",
         "name": "Okta Inc Class A",
-        "weight": 0.0099664
+        "weight": 0.010154299
+      },
+      {
+        "symbol": "TWLO",
+        "name": "Twilio Inc Class A",
+        "weight": 0.009186599
       },
       {
         "symbol": "EME",
         "name": "EMCOR Group Inc",
-        "weight": 0.009492801
-      },
-      {
-        "symbol": "CRDO",
-        "name": "Credo Technology Group Holding Ltd",
-        "weight": 0.0093961
+        "weight": 0.008745399
       },
       {
         "symbol": "FTI",
         "name": "TechnipFMC PLC",
-        "weight": 0.0075971
+        "weight": 0.0078708
       },
       {
-        "symbol": "NVT",
-        "name": "nVent Electric PLC",
-        "weight": 0.0074006
+        "symbol": "CRDO",
+        "name": "Credo Technology Group Holding Ltd",
+        "weight": 0.0074512
+      },
+      {
+        "symbol": "CASY",
+        "name": "Casey's General Stores Inc",
+        "weight": 0.0073435004
       }
     ],
     "returns": {
-      "1m": -2.26,
-      "3m": -2.93,
-      "real_3m": -3.51,
-      "ytd": 9.63,
-      "1y": 10.31
+      "1m": -1.21,
+      "3m": -5.59,
+      "real_3m": -6.15,
+      "ytd": 7.93,
+      "1y": 8.49
     }
   },
   "VBR": {
@@ -1273,67 +1267,67 @@
     "currency": "USD",
     "inception_date": "2004-01-30",
     "expense_ratio": 0.0005,
-    "aum": 64117555200,
+    "aum": 66995662848,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Small-Value",
     "top_holdings": [
       {
         "symbol": "MRNA",
         "name": "Moderna Inc",
-        "weight": 0.0078676
-      },
-      {
-        "symbol": "JBL",
-        "name": "Jabil Inc",
-        "weight": 0.0068359
+        "weight": 0.0085930005
       },
       {
         "symbol": "WSM",
         "name": "Williams-Sonoma Inc",
-        "weight": 0.0061053
+        "weight": 0.0064209998
       },
       {
         "symbol": "ATO",
         "name": "Atmos Energy Corp",
-        "weight": 0.0060119997
+        "weight": 0.0062852
       },
       {
-        "symbol": "FFIV",
-        "name": "F5 Inc",
-        "weight": 0.005733
-      },
-      {
-        "symbol": "SW",
-        "name": "Smurfit WestRock PLC",
-        "weight": 0.0052604
+        "symbol": "JBL",
+        "name": "Jabil Inc",
+        "weight": 0.0061648
       },
       {
         "symbol": "TPR",
         "name": "Tapestry Inc",
-        "weight": 0.0052164
+        "weight": 0.005002
       },
       {
-        "symbol": "THC",
-        "name": "Tenet Healthcare Corp",
-        "weight": 0.0046796
+        "symbol": "SW",
+        "name": "Smurfit WestRock PLC",
+        "weight": 0.0048757
       },
       {
-        "symbol": "VTRS",
-        "name": "Viatris Inc",
-        "weight": 0.0046286
+        "symbol": "USFD",
+        "name": "US Foods Holding Corp",
+        "weight": 0.0048352
+      },
+      {
+        "symbol": "RS",
+        "name": "Reliance Inc",
+        "weight": 0.0048120003
       },
       {
         "symbol": "OMC",
         "name": "Omnicom Group Inc",
-        "weight": 0.0045912
+        "weight": 0.0048092
+      },
+      {
+        "symbol": "THC",
+        "name": "Tenet Healthcare Corp",
+        "weight": 0.0047463
       }
     ],
     "returns": {
-      "1m": 5.37,
-      "3m": -0.05,
-      "real_3m": -0.65,
-      "ytd": 16.64,
-      "1y": 20.75
+      "1m": -1.22,
+      "3m": 0.19,
+      "real_3m": -0.41,
+      "ytd": 16.45,
+      "1y": 17.53
     }
   },
   "VEA": {
@@ -1344,67 +1338,67 @@
     "currency": "USD",
     "inception_date": "2007-07-26",
     "expense_ratio": 0.00029999999,
-    "aum": 313543393280,
+    "aum": 309073379328,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Developed-Large",
     "top_holdings": [
       {
         "symbol": "005930.KQ",
         "name": "Samsung Electronics Co Ltd",
-        "weight": 0.028148701
-      },
-      {
-        "symbol": "000660.KQ",
-        "name": "SK hynix Inc",
-        "weight": 0.022973198
+        "weight": 0.023819001
       },
       {
         "symbol": "ASML.AS",
         "name": "ASML Holding NV",
-        "weight": 0.021403302
+        "weight": 0.0191551
       },
       {
-        "symbol": "HSBA.L",
-        "name": "HSBC Holdings PLC",
-        "weight": 0.0104945
+        "symbol": "000660.KQ",
+        "name": "SK hynix Inc",
+        "weight": 0.018415
       },
       {
         "symbol": "ROP.SW",
         "name": "Roche Holding AG Ordinary Shares new",
-        "weight": 0.0090485
+        "weight": 0.010846401
       },
       {
         "symbol": "SHEL.L",
         "name": "Shell PLC",
-        "weight": 0.0085662
-      },
-      {
-        "symbol": "RY",
-        "name": "Royal Bank of Canada",
-        "weight": 0.0085177
+        "weight": 0.0099687
       },
       {
         "symbol": "NOVN.SW",
         "name": "Novartis AG Registered Shares",
-        "weight": 0.0082329
+        "weight": 0.0094915
       },
       {
-        "symbol": "8306.T",
-        "name": "Mitsubishi UFJ Financial Group Inc",
-        "weight": 0.007828
+        "symbol": "HSBA.L",
+        "name": "HSBC Holdings PLC",
+        "weight": 0.0092581
+      },
+      {
+        "symbol": "RY",
+        "name": "Royal Bank of Canada",
+        "weight": 0.0089753
       },
       {
         "symbol": "AZN.L",
         "name": "AstraZeneca PLC",
-        "weight": 0.0074962
+        "weight": 0.0088147
+      },
+      {
+        "symbol": "NESN.SW",
+        "name": "Nestle SA",
+        "weight": 0.0083325
       }
     ],
     "returns": {
-      "1m": -1.66,
-      "3m": -1.43,
-      "real_3m": -2.02,
-      "ytd": 12.21,
-      "1y": 16.8
+      "1m": -3.07,
+      "3m": -6.2,
+      "real_3m": -6.76,
+      "ytd": 9.03,
+      "1y": 13.07
     }
   },
   "VGIT": {
@@ -1415,16 +1409,16 @@
     "currency": "USD",
     "inception_date": "2009-11-23",
     "expense_ratio": 0.00029999999,
-    "aum": 47829745664,
+    "aum": 49345646592,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Intermediate",
     "top_holdings": null,
     "returns": {
-      "1m": 2.26,
-      "3m": -0.01,
-      "real_3m": -0.61,
-      "ytd": -0.78,
-      "1y": -0.16
+      "1m": -0.74,
+      "3m": -0.58,
+      "real_3m": -1.17,
+      "ytd": -1.48,
+      "1y": -1.41
     }
   },
   "VGLT": {
@@ -1435,16 +1429,16 @@
     "currency": "USD",
     "inception_date": "2010-01-04",
     "expense_ratio": 0.00029999999,
-    "aum": 14842457088,
+    "aum": 16399834112,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Long",
     "top_holdings": null,
     "returns": {
-      "1m": 5.2,
-      "3m": 0.77,
-      "real_3m": 0.17,
-      "ytd": -2.51,
-      "1y": -4.39
+      "1m": -1.89,
+      "3m": -1.37,
+      "real_3m": -1.96,
+      "ytd": -4.19,
+      "1y": -5.09
     }
   },
   "VGSH": {
@@ -1455,16 +1449,16 @@
     "currency": "USD",
     "inception_date": "2009-11-23",
     "expense_ratio": 0.00029999999,
-    "aum": 39489773568,
+    "aum": 41377878016,
     "asset_class": "Fixed Income \u0026 Cash",
     "asset_type": "Bond-US-Short",
     "top_holdings": null,
     "returns": {
-      "1m": 0.96,
-      "3m": 0.63,
-      "real_3m": 0.03,
-      "ytd": 1.41,
-      "1y": 2.22
+      "1m": -0.35,
+      "3m": 0.1,
+      "real_3m": -0.5,
+      "ytd": 1.03,
+      "1y": 1.41
     }
   },
   "VIG": {
@@ -1475,67 +1469,67 @@
     "currency": "USD",
     "inception_date": "2006-05-02",
     "expense_ratio": 0.0004,
-    "aum": 127597993984,
+    "aum": 135700684800,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large-Value",
     "top_holdings": [
       {
-        "symbol": "MSFT",
-        "name": "Microsoft Corp",
-        "weight": 0.049085304
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.0489014
-      },
-      {
-        "symbol": "AVGO",
-        "name": "Broadcom Inc",
-        "weight": 0.043037
+        "weight": 0.047556803
       },
       {
         "symbol": "LLY",
         "name": "Eli Lilly and Co",
-        "weight": 0.0410396
+        "weight": 0.0472483
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corp",
+        "weight": 0.0469429
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom Inc",
+        "weight": 0.0375516
       },
       {
         "symbol": "JPM",
         "name": "JPMorgan Chase \u0026 Co",
-        "weight": 0.0389813
+        "weight": 0.037319
       },
       {
         "symbol": "XOM",
         "name": "ExxonMobil Holdings Corp",
-        "weight": 0.0296641
+        "weight": 0.032074
       },
       {
         "symbol": "JNJ",
         "name": "Johnson \u0026 Johnson",
-        "weight": 0.0282804
+        "weight": 0.0274261
       },
       {
         "symbol": "V",
         "name": "Visa Inc Class A",
-        "weight": 0.0253272
+        "weight": 0.0274015
       },
       {
         "symbol": "WMT",
         "name": "Walmart Inc",
-        "weight": 0.0205287
+        "weight": 0.0229287
       },
       {
         "symbol": "ABBV",
         "name": "AbbVie Inc",
-        "weight": 0.020490501
+        "weight": 0.021707699
       }
     ],
     "returns": {
-      "1m": 6.19,
-      "3m": 4,
-      "real_3m": 3.38,
-      "ytd": 14.1,
-      "1y": 15.59
+      "1m": -1.12,
+      "3m": 2.21,
+      "real_3m": 1.6,
+      "ytd": 13.04,
+      "1y": 13.1
     }
   },
   "VNQ": {
@@ -1546,67 +1540,67 @@
     "currency": "USD",
     "inception_date": "2004-09-29",
     "expense_ratio": 0.0013,
-    "aum": 66417905664,
+    "aum": 69458698240,
     "asset_class": "Commodities \u0026 Real Estate",
     "asset_type": "REITs-US",
     "top_holdings": [
       {
         "symbol": "VRTPX",
         "name": "Vanguard Real Estate II Index",
-        "weight": 0.1451014
+        "weight": 0.145605
       },
       {
         "symbol": "WELL",
         "name": "Welltower Inc",
-        "weight": 0.091210805
+        "weight": 0.0891607
       },
       {
         "symbol": "PLD",
         "name": "Prologis Inc",
-        "weight": 0.0686077
+        "weight": 0.0648752
       },
       {
         "symbol": "EQIX",
         "name": "Equinix Inc",
-        "weight": 0.056542102
+        "weight": 0.054356698
       },
       {
         "symbol": "AMT",
         "name": "American Tower Corp",
-        "weight": 0.043221403
+        "weight": 0.0475663
       },
       {
         "symbol": "SPG",
         "name": "Simon Property Group Inc",
-        "weight": 0.0368971
+        "weight": 0.0383922
       },
       {
         "symbol": "DLR",
         "name": "Digital Realty Trust Inc",
-        "weight": 0.036805797
-      },
-      {
-        "symbol": "O",
-        "name": "Realty Income Corp",
-        "weight": 0.0284775
+        "weight": 0.0363492
       },
       {
         "symbol": "PSA",
         "name": "Public Storage",
-        "weight": 0.026882902
+        "weight": 0.029613
+      },
+      {
+        "symbol": "O",
+        "name": "Realty Income Corp",
+        "weight": 0.0286432
       },
       {
         "symbol": "VMRK",
         "name": "Vivmark Residential",
-        "weight": 0.0246472
+        "weight": 0.0240887
       }
     ],
     "returns": {
-      "1m": 4.81,
-      "3m": -4.24,
-      "real_3m": -4.81,
-      "ytd": 9.18,
-      "1y": 9.6
+      "1m": -0.21,
+      "3m": -0.64,
+      "real_3m": -1.23,
+      "ytd": 10.25,
+      "1y": 9.04
     }
   },
   "VOO": {
@@ -1617,67 +1611,67 @@
     "currency": "USD",
     "inception_date": "2010-09-09",
     "expense_ratio": 0.00029999999,
-    "aum": 1729312194560,
+    "aum": 1735726989312,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large",
     "top_holdings": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 0.0839263
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.073804595
+        "weight": 0.076998904
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 0.0758156
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.0578348
+        "weight": 0.0593303
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.0371372
+        "weight": 0.036117002
       },
       {
         "symbol": "GOOGL",
         "name": "Alphabet Inc Class A",
-        "weight": 0.0307199
+        "weight": 0.0251731
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom Inc",
-        "weight": 0.025373198
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc Class C",
-        "weight": 0.0245368
+        "weight": 0.0237499
       },
       {
         "symbol": "META",
         "name": "Meta Platforms Inc Class A",
-        "weight": 0.024284301
+        "weight": 0.0207613
       },
       {
-        "symbol": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 0.0182666
+        "symbol": "GOOG",
+        "name": "Alphabet Inc Class C",
+        "weight": 0.020211302
+      },
+      {
+        "symbol": "LLY",
+        "name": "Eli Lilly and Co",
+        "weight": 0.0173647
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.0151844
+        "weight": 0.0172499
       }
     ],
     "returns": {
-      "1m": -0.86,
-      "3m": 1.45,
-      "real_3m": 0.84,
-      "ytd": 11.75,
-      "1y": 12.41
+      "1m": -2.06,
+      "3m": -3.07,
+      "real_3m": -3.65,
+      "ytd": 8.9,
+      "1y": 9.49
     }
   },
   "VSS": {
@@ -1688,67 +1682,67 @@
     "currency": "USD",
     "inception_date": "2009-04-06",
     "expense_ratio": 0.00059999997,
-    "aum": 13987589120,
+    "aum": 13199169536,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Developed-Small",
     "top_holdings": [
       {
-        "symbol": "DPM.TO",
-        "name": "DPM Metals Inc",
-        "weight": 0.0023637
-      },
-      {
-        "symbol": "ELD.TO",
-        "name": "Eldorado Gold Corp",
-        "weight": 0.0022801
-      },
-      {
-        "symbol": "GTT.PA",
-        "name": "Gaztransport et technigaz SA",
-        "weight": 0.0022227
-      },
-      {
         "symbol": "STB.OL",
         "name": "Storebrand ASA",
-        "weight": 0.0020478
-      },
-      {
-        "symbol": "TKA.DE",
-        "name": "thyssenkrupp AG",
-        "weight": 0.0020191001
-      },
-      {
-        "symbol": "GMIN.TO",
-        "name": "G Mining Ventures Corp",
-        "weight": 0.0018836
-      },
-      {
-        "symbol": "NKT.CO",
-        "name": "NKT AS",
-        "weight": 0.0017759
-      },
-      {
-        "symbol": "ALSYDB.CO",
-        "name": "AL Sydbank AS",
-        "weight": 0.0017713
+        "weight": 0.0022585
       },
       {
         "symbol": "FRO",
         "name": "Frontline PLC",
-        "weight": 0.0017634
+        "weight": 0.0021108
       },
       {
-        "symbol": "3081.TWO",
-        "name": "LandMark Optoelectronics Corp",
-        "weight": 0.0017374
+        "symbol": "GTT.PA",
+        "name": "Gaztransport et technigaz SA",
+        "weight": 0.0019936
+      },
+      {
+        "symbol": "SOBO.TO",
+        "name": "South Bow Corp",
+        "weight": 0.0019713
+      },
+      {
+        "symbol": "DPM.TO",
+        "name": "DPM Metals Inc",
+        "weight": 0.001952
+      },
+      {
+        "symbol": "ELD.TO",
+        "name": "Eldorado Gold Corp",
+        "weight": 0.0018967
+      },
+      {
+        "symbol": "CPX.TO",
+        "name": "Capital Power Corp",
+        "weight": 0.0018540999
+      },
+      {
+        "symbol": "ALSYDB.CO",
+        "name": "AL Sydbank AS",
+        "weight": 0.0017946
+      },
+      {
+        "symbol": "LTMC.MI",
+        "name": "Lottomatica Group SpA",
+        "weight": 0.0017901
+      },
+      {
+        "symbol": "AED.BR",
+        "name": "Aedifica SA",
+        "weight": 0.0017636999
       }
     ],
     "returns": {
-      "1m": -4.64,
-      "3m": -1.46,
-      "real_3m": -2.05,
-      "ytd": 4.05,
-      "1y": 7.22
+      "1m": -2.81,
+      "3m": -8.73,
+      "real_3m": -9.27,
+      "ytd": 1.5,
+      "1y": 4.24
     }
   },
   "VT": {
@@ -1759,67 +1753,67 @@
     "currency": "USD",
     "inception_date": "2008-06-26",
     "expense_ratio": 0.00059999997,
-    "aum": 101182521344,
+    "aum": 101676023808,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Developed-Large",
     "top_holdings": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 0.0454318
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.041058302
+        "weight": 0.0433196
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 0.041505598
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.032492198
+        "weight": 0.0337106
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.0206092
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc Class A",
-        "weight": 0.0173223
+        "weight": 0.0202706
       },
       {
         "symbol": "2330.TW",
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 0.016245801
+        "weight": 0.0150761
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc Class A",
+        "weight": 0.014457
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom Inc",
-        "weight": 0.0139319
+        "weight": 0.0131893
       },
       {
         "symbol": "META",
         "name": "Meta Platforms Inc Class A",
-        "weight": 0.0135921
+        "weight": 0.0117531
       },
       {
         "symbol": "GOOG",
         "name": "Alphabet Inc Class C",
-        "weight": 0.0135857
+        "weight": 0.0112158
       },
       {
-        "symbol": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 0.0102386
+        "symbol": "TSLA",
+        "name": "Tesla Inc",
+        "weight": 0.0101548005
       }
     ],
     "returns": {
-      "1m": -1.6,
-      "3m": -0.08,
-      "real_3m": -0.68,
-      "ytd": 11.06,
-      "1y": 12.52
+      "1m": -2.06,
+      "3m": -4.39,
+      "real_3m": -4.96,
+      "ytd": 8.62,
+      "1y": 10.15
     }
   },
   "VUG": {
@@ -1830,67 +1824,67 @@
     "currency": "USD",
     "inception_date": "2004-01-30",
     "expense_ratio": 0.00029999999,
-    "aum": 392072069120,
+    "aum": 370541953024,
     "asset_class": "US Equities",
     "asset_type": "Stocks-US-Large-Growth",
     "top_holdings": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 0.1348231
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc",
-        "weight": 0.1250085
+        "weight": 0.1369051
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 0.1278481
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
-        "weight": 0.0974123
+        "weight": 0.104899794
       },
       {
         "symbol": "GOOGL",
         "name": "Alphabet Inc Class A",
-        "weight": 0.0515838
-      },
-      {
-        "symbol": "AVGO",
-        "name": "Broadcom Inc",
-        "weight": 0.0433712
+        "weight": 0.044394698
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com Inc",
-        "weight": 0.0425988
+        "weight": 0.043488998
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom Inc",
+        "weight": 0.0426168
       },
       {
         "symbol": "META",
         "name": "Meta Platforms Inc Class A",
-        "weight": 0.0423264
+        "weight": 0.0379867
       },
       {
         "symbol": "GOOG",
         "name": "Alphabet Inc Class C",
-        "weight": 0.040895298
+        "weight": 0.0353406
       },
       {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices Inc",
-        "weight": 0.0265756
+        "symbol": "LLY",
+        "name": "Eli Lilly and Co",
+        "weight": 0.033736702
       },
       {
         "symbol": "TSLA",
         "name": "Tesla Inc",
-        "weight": 0.0265308
+        "weight": 0.0316378
       }
     ],
     "returns": {
-      "1m": -5.6,
-      "3m": -0.06,
-      "real_3m": -0.66,
-      "ytd": 4.95,
-      "1y": 3.26
+      "1m": -1.77,
+      "3m": -5.43,
+      "real_3m": -5.99,
+      "ytd": 1.85,
+      "1y": 1.74
     }
   },
   "VWO": {
@@ -1901,67 +1895,67 @@
     "currency": "USD",
     "inception_date": "2005-03-10",
     "expense_ratio": 0.00059999997,
-    "aum": 164656922624,
+    "aum": 153782910976,
     "asset_class": "Global Equities",
     "asset_type": "Stocks-Emerging-Large",
     "top_holdings": [
       {
         "symbol": "2330.TW",
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 0.1574503
+        "weight": 0.1532611
       },
       {
         "symbol": "0700.HK",
         "name": "Tencent Holdings Ltd",
-        "weight": 0.0281666
+        "weight": 0.0270003
       },
       {
         "symbol": "9988.HK",
         "name": "Alibaba Group Holding Ltd Ordinary Shares",
-        "weight": 0.021119699
+        "weight": 0.020524198
       },
       {
         "symbol": "2454.TW",
         "name": "MediaTek Inc",
-        "weight": 0.01875
-      },
-      {
-        "symbol": "2308.TW",
-        "name": "Delta Electronics Inc",
-        "weight": 0.0094558
+        "weight": 0.015271
       },
       {
         "symbol": "00939",
         "name": "China Construction Bank Corp Class H",
-        "weight": 0.009099199
+        "weight": 0.0102071
       },
       {
         "symbol": "2317.TW",
         "name": "Hon Hai Precision Industry Co Ltd",
-        "weight": 0.0079443995
+        "weight": 0.0080003
       },
       {
         "symbol": "HDFCBANK.NS",
         "name": "HDFC Bank Ltd",
-        "weight": 0.0069686
+        "weight": 0.0073905997
       },
       {
         "symbol": "RELIANCE.NS",
         "name": "Reliance Industries Ltd",
-        "weight": 0.0068818997
+        "weight": 0.0072975997
       },
       {
         "symbol": "01398",
         "name": "Industrial And Commercial Bank Of China Ltd Class H",
-        "weight": 0.0064797997
+        "weight": 0.0071446
+      },
+      {
+        "symbol": "ICICIBANK.NS",
+        "name": "ICICI Bank Ltd",
+        "weight": 0.0069274004
       }
     ],
     "returns": {
-      "1m": -6.41,
-      "3m": -5.33,
-      "real_3m": -5.89,
-      "ytd": 3.58,
-      "1y": 2.87
+      "1m": -0.7,
+      "3m": -8.68,
+      "real_3m": -9.22,
+      "ytd": 3.2,
+      "1y": 4.28
     }
   }
 }
